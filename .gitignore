@@ -1,0 +1,6 @@
+checkpoints/
+resultats_essai/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+__MACOSX/
