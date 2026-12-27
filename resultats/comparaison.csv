@@ -1,0 +1,9 @@
+,Avant (%),Après (%),Gain (points)
+JSON valide,100.0,100.0,0.0
+Champs exacts,98.46617578905,99.75154044921486,1.2853646601648592
+Facture exacte,63.33333333333333,93.33333333333333,30.0
+Numéro exact,100.0,100.0,0.0
+TTC exact,100.0,100.0,0.0
+Lignes exactes,73.33333333333333,93.33333333333333,20.0
+Facture exacte (sans correction),3.3333333333333335,93.33333333333333,90.0
+JSON pur (sans balises),0.0,100.0,100.0
