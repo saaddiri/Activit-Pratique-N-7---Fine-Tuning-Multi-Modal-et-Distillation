@@ -10,6 +10,8 @@ Transformer l'image d'une facture en JSON structuré, en spécialisant le modèl
 - `factures/` : dataset fictif (images et annotations)
 - `nouvelles_factures/` : 3 factures fictives inédites, créées pour le test final
 - `resultats/` : prédictions, scores et graphiques
+- `resultats/adaptateur.zip` : adaptateur LoRA entraîné
+- `demo_interface.ipynb` : interface web de démonstration
 
 ## 3. Données
 - 240 factures d'entraînement, 30 de validation, 30 de test.
@@ -99,3 +101,15 @@ Ce projet utilise SFT et LoRA. QLoRA et la distillation n'ont pas été expérim
 
 ## 12. Perspectives
 Le modèle pourrait devenir un outil appelé par un agent IA : lecture de la facture, contrôle des calculs, puis validation humaine en cas d'alerte. La même méthode pourrait servir à analyser des photos d'équipements en panne.
+
+## 13. Interface de démonstration
+![Interface : comparaison avant et après](resultats/interface_1.png)
+
+![Interface : articles et réponses du modèle](resultats/interface_2.png)
+
+L'interface, réalisée avec Gradio, lit une facture avec le modèle avant et après fine-tuning. Elle affiche un résumé, les articles et trois contrôles, puis permet de télécharger le JSON.
+
+Pour la lancer sur Kaggle :
+1. importer `demo_interface.ipynb` et ajouter `resultats/adaptateur.zip` dans **Input** ;
+2. activer le GPU T4 x2 et Internet ;
+3. cliquer sur **Run All**, puis ouvrir le lien `.gradio.live`.
